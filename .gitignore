@@ -1,0 +1,18 @@
+old/
+.venv/
+models/base/*
+models/checkpoints/*
+data/modified_numina_math_cot/*
+data/tokenized_numina_math_cot/*
+logs/eval/*
+logs/train/*
+
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.egg-info/
+*.egg
